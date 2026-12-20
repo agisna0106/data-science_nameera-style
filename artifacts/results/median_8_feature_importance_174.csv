@@ -1,0 +1,18 @@
+feature,importance
+numeric__early_rank_pct,0.2187362717767946
+numeric__early_count,0.2120334869355421
+numeric__early_share,0.18991181870896617
+numeric__early_in_color,0.13065635938425596
+categorical__age_group_Dewasa,0.0896528108585226
+categorical__age_group_Anak,0.07850156328378502
+numeric__color_share_early,0.0196600767380218
+categorical__product_type_Dress,0.008842960571551546
+categorical__size_S,0.008133093708263447
+categorical__size_M,0.0080933726973008
+categorical__product_type_Koko,0.007686751111811499
+categorical__color_Rose Pink,0.007179970542380345
+categorical__color_Iron Grey,0.006789506128227801
+categorical__color_Black,0.004496748324517768
+categorical__size_XL,0.004417809030458224
+categorical__size_L,0.0026938177878891665
+categorical__color_Sage Green,0.0025135824117112665

@@ -1,0 +1,25 @@
+cutoff,model_name,TN,FP,FN,TP,total_predictions
+130,Decision Tree,834,46,24,356,1260
+130,Logistic Regression,856,24,3,377,1260
+130,Majority Baseline,880,0,380,0,1260
+130,Naive Early Rank,860,20,20,360,1260
+130,RF Product Attributes,817,63,23,357,1260
+130,Random Forest,859,21,20,360,1260
+174,Decision Tree,841,39,38,342,1260
+174,Logistic Regression,854,26,15,365,1260
+174,Majority Baseline,880,0,380,0,1260
+174,Naive Early Rank,820,60,60,320,1260
+174,RF Product Attributes,817,63,23,357,1260
+174,Random Forest,849,31,13,367,1260
+217,Decision Tree,809,71,67,313,1260
+217,Logistic Regression,831,49,4,376,1260
+217,Majority Baseline,880,0,380,0,1260
+217,Naive Early Rank,840,40,40,340,1260
+217,RF Product Attributes,817,63,23,357,1260
+217,Random Forest,829,51,20,360,1260
+260,Decision Tree,818,62,44,336,1260
+260,Logistic Regression,842,38,1,379,1260
+260,Majority Baseline,880,0,380,0,1260
+260,Naive Early Rank,840,40,40,340,1260
+260,RF Product Attributes,817,63,23,357,1260
+260,Random Forest,839,41,21,359,1260
